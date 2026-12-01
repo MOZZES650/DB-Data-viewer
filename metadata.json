@@ -1,0 +1,6 @@
+{
+  "name": "GoFlow",
+  "description": "Visual drag-and-drop data pipeline workbench with real-time previews, multi-format exports, and Go CLI code generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
